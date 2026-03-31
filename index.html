@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>藏宝阁运营一组 AI 业务化进展汇报</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Lightbox Overlay -->
+<div class="lightbox-overlay" id="lightbox">
+  <img src="" alt="大图预览" id="lightbox-img">
+</div>
+
+<!-- Navigation Bar -->
+<nav class="nav-bar">
+  <a href="#page1">封面</a>
+  <a href="#page2">目录</a>
+  <a href="#page3">用户侧-货与决策</a>
+  <a href="#page4">用户侧-人与服务</a>
+  <a href="#page5">用户侧-场与工具</a>
+  <a href="#page6">提效-自动化配置</a>
+  <a href="#page7">提效-数据监控与SOP</a>
+  <a href="#page8">增长-小游戏矩阵</a>
+  <a href="#page9">规划与挑战</a>
+</nav>
+
+<div class="slide-wrapper" style="margin-top: 56px;">
+
+<!-- ========== PAGE 1: COVER ========== -->
+<div class="slide cover" id="page1">
+  <div class="cover-bg">
+    <!-- Neural network nodes -->
+    <div class="node" style="top:12%;left:10%"></div>
+    <div class="node" style="top:8%;left:30%"></div>
+    <div class="node" style="top:20%;left:55%"></div>
+    <div class="node" style="top:15%;left:80%"></div>
+    <div class="node" style="top:35%;left:5%"></div>
+    <div class="node" style="top:45%;left:25%"></div>
+    <div class="node" style="top:40%;left:70%"></div>
+    <div class="node" style="top:50%;left:90%"></div>
+    <div class="node" style="top:65%;left:15%"></div>
+    <div class="node" style="top:70%;left:45%"></div>
+    <div class="node" style="top:60%;left:75%"></div>
+    <div class="node" style="top:80%;left:35%"></div>
+    <div class="node" style="top:85%;left:60%"></div>
+    <div class="node" style="top:75%;left:88%"></div>
+    <div class="node" style="top:90%;left:20%"></div>
+    <!-- Neural network lines -->
+    <div class="line" style="top:13%;left:11%;width:200px;transform:rotate(5deg)"></div>
+    <div class="line" style="top:18%;left:32%;width:280px;transform:rotate(3deg)"></div>
+    <div class="line" style="top:42%;left:26%;width:350px;transform:rotate(-8deg)"></div>
+    <div class="line" style="top:67%;left:16%;width:300px;transform:rotate(10deg)"></div>
+    <div class="line" style="top:82%;left:36%;width:250px;transform:rotate(-5deg)"></div>
+    <div class="line" style="top:50%;left:5%;width:180px;transform:rotate(30deg)"></div>
+    <div class="line" style="top:30%;left:60%;width:200px;transform:rotate(-15deg)"></div>
+    <div class="line" style="top:72%;left:50%;width:320px;transform:rotate(6deg)"></div>
+  </div>
+  <div class="cover-content">
+    <h1>藏宝阁 <span>AI</span> 业务化进展汇报</h1>
+    <p class="cover-sub">重塑藏宝阁站内体验，构建研运一体化新范式</p>
+    <div class="cover-meta">
+      <span>🏢 藏宝阁运营一组</span>
+      <span>📅 2026年3月</span>
+    </div>
+  </div>
+  <div class="cover-bottom-bar"></div>
+  <span class="page-badge">01 / 09</span>
+</div>
+
+<!-- ========== PAGE 2: TOC ========== -->
+<div class="slide" id="page2">
+  <div class="slide-header">
+    <span class="page-num">02</span>
+    <h2>目 录</h2>
+    <span class="subtitle">CONTENTS</span>
+  </div>
+  <div class="slide-body">
+    <div class="toc-grid">
+      <div class="toc-item">
+        <div class="toc-num">01</div>
+        <div class="toc-text">
+          <h3>用户侧创新</h3>
+          <p>AI 重构「人、货、场与工具」，全面升级用户交易体验与决策效率</p>
+          <span class="toc-count">10 项功能</span>
+        </div>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">02</div>
+        <div class="toc-text">
+          <h3>内部提效</h3>
+          <p>全链路自动化与数据赋能，释放人力、降低对个人经验依赖</p>
+          <span class="toc-count">7 项功能</span>
+        </div>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">03</div>
+        <div class="toc-text">
+          <h3>增长引擎</h3>
+          <p>小游戏矩阵渗透，低成本获客并反哺主站业务</p>
+          <span class="toc-count">5 款小游戏</span>
+        </div>
+      </div>
+      <div class="toc-item">
+        <div class="toc-num">04</div>
+        <div class="toc-text">
+          <h3>规划与挑战</h3>
+          <p>AI 驱动的敏捷管线建设，打破传统流程瓶颈</p>
+          <span class="toc-count">核心诉求</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span class="page-badge">02 / 09</span>
+</div>
+
+<!-- ========== SECTION DIVIDER ========== -->
+<div class="section-divider">
+  <div class="divider-line">PART 01 · 用户侧创新</div>
+</div>
+
+<!-- ========== PAGE 3: 货与决策 ========== -->
+<div class="slide" id="page3">
+  <div class="slide-header">
+    <span class="page-num">03</span>
+    <h2>用户侧创新 (1/3) —【货与决策】深度理解，辅助决策</h2>
+  </div>
+  <div class="slide-body">
+    <div class="card-grid-3">
+      <!-- Card 1 -->
+      <div class="card card-with-img">
+        <div class="card-icon red">🔍</div>
+        <h4>收藏商品 AI 解析</h4>
+        <div class="card-item">
+          <div class="dot"></div>
+          <div><strong>需求：</strong>商品参数复杂，用户难以快速识别性价比</div>
+        </div>
+        <div class="card-item">
+          <div class="dot blue"></div>
+          <div><strong>收益：</strong>缩短犹豫期，提升购买转化</div>
+        </div>
+        <span class="status-tag dev">🔧 开发中 · 预计3/31上线</span>
+        <div class="card-img-wrap">
+          <div class="click-hint-wrapper">
+            <img src="images/image8.png" class="img-showcase small img-clickable" alt="收藏商品AI解析">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="card card-with-img">
+        <div class="card-icon blue">⚔️</div>
+        <h4>商品 PK 的 AI 能力</h4>
+        <div class="card-item">
+          <div class="dot"></div>
+          <div><strong>需求：</strong>同类商品差异点不直观，传统对比工具体验差</div>
+        </div>
+        <div class="card-item">
+          <div class="dot blue"></div>
+          <div><strong>收益：</strong>直观展示优劣势，促进高价商品流通</div>
+        </div>
+        <span class="status-tag plan">📋 开发评估中，待策划推进排期</span>
+        <div class="card-img-wrap">
+          <div class="click-hint-wrapper">
+            <img src="images/image9.png" class="img-showcase small img-clickable" alt="商品PK AI能力">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="card card-with-img">
+        <div class="card-icon green">✨</div>
+        <h4>AI生成式推荐升级</h4>
+        <div class="card-item">
+          <div class="dot"></div>
+          <div><strong>需求：</strong>传统推荐缺乏解释性，无法激发潜在需求</div>
+        </div>
+        <div class="card-item">
+          <div class="dot blue"></div>
+          <div><strong>收益：</strong>CTR 提升，挖掘用户隐性偏好</div>
+        </div>
+        <span class="status-tag dev">🔧 开发中 · 预计4/3上线</span>
+        <div class="card-img-wrap">
+          <div class="click-hint-wrapper">
+            <img src="images/image_shengcheng.png" class="img-showcase small img-clickable" alt="生成式推荐升级">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="core-conclusion">
+    <div class="label">💡 核心结论</div>
+    <p>利用 AI 解决非标品"看不懂、比不清、选不准"的痛点，降低用户决策门槛，缩短交易决策周期。</p>
+  </div>
+  <span class="page-badge">03 / 09</span>
+</div>
+
+<!-- ========== PAGE 4: 人与服务 ========== -->
+<div class="slide" id="page4">
+  <div class="slide-header">
+    <span class="page-num">04</span>
+    <h2>用户侧创新 (2/3) —【人与服务】全时陪伴，主动服务</h2>
+  </div>
+  <div class="slide-body p4-body">
+    <!-- ===== ROW 1: 购物Agent(左) + 智能助手(右) ===== -->
+    <div class="p4-row">
+      <div class="p4-row-left">
+        <div class="card p4-card p4-vcard">
+          <!-- 1. Icon -->
+          <div class="card-icon red">🛒</div>
+          <!-- 2. Title -->
+          <h4>藏宝阁购物 Agent</h4>
+          <!-- 3. Body -->
+          <div class="p4-vcard-body">
+            <div class="card-item">
+              <div class="dot"></div>
+              <div><strong>需求：</strong>模糊搜索无法精准匹配，需自然语言交互</div>
+            </div>
+            <div class="card-item">
+              <div class="dot blue"></div>
+              <div><strong>收益：</strong>提升搜索无结果场景下的留存与转化</div>
+            </div>
+            <div class="card-item">
+              <div class="dot green"></div>
+              <div><strong>亮点：</strong>AI 自动筛选 + 自动输出选货报告</div>
+            </div>
+          </div>
+          <!-- 4. Tag -->
+          <span class="status-tag testing">🧪 Demo已完成 · 待与策划、技术沟通</span>
+          <!-- Screenshots -->
+          <div class="img-row p4-img-row">
+            <div class="click-hint-wrapper">
+              <img src="images/image2.png" class="img-clickable" alt="购物Agent截图1">
+              <div class="click-hint-overlay">
+                <span class="hint-icon">👆</span>
+                <span class="hint-text">点击预览</span>
+              </div>
+            </div>
+            <div class="click-hint-wrapper">
+              <img src="images/image5.png" class="img-clickable" alt="购物Agent截图2">
+              <div class="click-hint-overlay">
+                <span class="hint-icon">👆</span>
+                <span class="hint-text">点击预览</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="p4-row-right">
+        <div class="chat-mockup p4-chat">
+          <div class="chat-header">🤖 藏宝阁智能助手</div>
+          <div class="chat-bubble user">帮我找一只高速攻宠，预算3000以内</div>
+          <div class="chat-bubble ai">已为您筛选到 3 只符合条件的召唤兽：<br>1. 须弥真言雷鸟人 速度1326 ¥2,800<br>2. 高必善恶鬼将 速度1298 ¥2,650<br>正在生成详细对比报告...</div>
+          <div class="chat-bubble user">第一只和第二只帮我PK一下</div>
+          <div class="chat-bubble ai">📊 综合评分：雷鸟人 8.5分 vs 鬼将 7.8分<br>✅ 推荐雷鸟人：速度优势明显，技能覆盖更全面</div>
+          <div class="chat-bubble user">那就帮我下单雷鸟人吧</div>
+          <div class="chat-bubble ai">🛒 已将商品加入购物车，正在为您发起还价...</div>
+        </div>
+      </div>
+    </div>
+    <!-- ===== ROW 2: 还价托管文本(左) + 还价托管截图(右) ===== -->
+    <div class="p4-row">
+      <div class="p4-row-left">
+        <div class="card p4-card p4-vcard">
+          <!-- 1. Icon -->
+          <div class="card-icon blue">🤝</div>
+          <!-- 2. Title -->
+          <h4>AI 智能还价托管</h4>
+          <!-- 3. Body -->
+          <div class="p4-vcard-body">
+            <div class="card-item">
+              <div class="dot"></div>
+              <div><strong>需求：</strong>每月大量卖家未应答订单，导致订单流失</div>
+            </div>
+            <div class="card-item">
+              <div class="dot blue"></div>
+              <div><strong>收益：</strong>24h AI代为议价，自动成交，提升还价成功率</div>
+            </div>
+            <div class="card-item">
+              <div class="dot green"></div>
+              <div><strong>亮点：</strong>卖家设定底价 → AI 自动接受合理报价 → 自动完成交易</div>
+            </div>
+          </div>
+          <!-- 4. Tag -->
+          <span class="status-tag plan">📋 方案已产出 · 待策划评审</span>
+        </div>
+      </div>
+      <div class="p4-row-right">
+        <div class="click-hint-wrapper p4-haggle-preview">
+          <img src="images/image10.png" class="img-clickable p4-preview-img" alt="AI智能还价托管">
+          <div class="click-hint-overlay">
+            <span class="hint-icon">👆</span>
+            <span class="hint-text">点击预览</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="core-conclusion">
+    <div class="label">💡 核心结论</div>
+    <p>从"被动搜索"转向"主动服务"，打造 24/7 拟人化智能交易管家，覆盖选购、比价、议价全链路。</p>
+  </div>
+  <span class="page-badge">04 / 09</span>
+</div>
+
+<!-- ========== PAGE 5: 场与工具 ========== -->
+<div class="slide" id="page5">
+  <div class="slide-header">
+    <span class="page-num">05</span>
+    <h2>用户侧创新 (3/3) —【场与工具】内容生态与效率工具</h2>
+  </div>
+  <div class="slide-body">
+    <div class="card-grid-3">
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="card-icon red">📰</div>
+        <h4>藏宝阁《梦幻头条》</h4>
+        <div class="card-item">
+          <div class="dot"></div>
+          <div><strong>需求：</strong>缺乏消费类内容引导，用户逛的深度不足</div>
+        </div>
+        <div class="card-item">
+          <div class="dot blue"></div>
+          <div><strong>收益：</strong>信息聚合，增加用户停留时长</div>
+        </div>
+        <div class="card-item">
+          <div class="dot green"></div>
+          <div><strong>参考：</strong>小黑盒模式，游戏垂类资讯聚合</div>
+        </div>
+        <span class="status-tag testing">🧪 初版已完成 · 优化中</span>
+        <div class="click-hint-wrapper" style="margin-top:8px;">
+            <img src="images/image7.png" class="img-showcase small img-clickable" alt="梦幻头条">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="card-icon green">📝</div>
+        <h4>PGC 内容 AI 生产</h4>
+        <div class="card-item">
+          <div class="dot"></div>
+          <div><strong>需求：</strong>人工生产内容成本高、效率低</div>
+        </div>
+        <div class="card-item">
+          <div class="dot blue"></div>
+          <div><strong>收益：</strong>千人千面内容分发，维系流失用户</div>
+        </div>
+        <div class="card-item">
+          <div class="dot green"></div>
+          <div><strong>示例：</strong>服务器每周探访报告，自动AI生成</div>
+        </div>
+        <span class="status-tag live">📅 待策划排期</span>
+        <div class="click-hint-wrapper" style="margin-top:8px;">
+            <img src="images/image_pgc.png" class="img-showcase small img-clickable" alt="PGC内容AI生产">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="card-icon orange">🎯</div>
+        <h4>AI 答题工具</h4>
+        <div class="card-item">
+          <div class="dot"></div>
+          <div><strong>需求：</strong>游戏内答题活动查询繁琐</div>
+        </div>
+        <div class="card-item">
+          <div class="dot blue"></div>
+          <div><strong>收益：</strong>引流钩子，提升工具类流量与流失用户登录</div>
+        </div>
+        <div class="card-item">
+          <div class="dot green"></div>
+          <div><strong>形态：</strong>扫码答题，AI实时解析</div>
+        </div>
+        <span class="status-tag live">✅ demo完成 · 待策划程序部署</span>
+        <div class="click-hint-wrapper" style="margin-top:8px;">
+            <img src="images/image1.png" class="img-showcase small img-clickable" alt="AI答题工具">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+      </div>
+    </div>
+  </div>
+  <div class="core-conclusion">
+    <div class="label">💡 核心结论</div>
+    <p>以 AI 生产内容（AIGC）填充流量洼地，以插件工具延伸服务边界，实现"即使不玩游戏，也愿意来藏宝阁"。</p>
+  </div>
+  <span class="page-badge">05 / 09</span>
+</div>
+
+<!-- ========== SECTION DIVIDER ========== -->
+<div class="section-divider">
+  <div class="divider-line">PART 02 · 内部提效</div>
+</div>
+
+<!-- ========== PAGE 6: 自动化配置 ========== -->
+<div class="slide" id="page6">
+  <div class="slide-header">
+    <span class="page-num">06</span>
+    <h2>内部提效 (1/2) —【自动化配置】释放人力，精准投放</h2>
+  </div>
+  <div class="slide-body">
+    <div class="flow-compare">
+      <!-- Old Way -->
+      <div class="flow-col old">
+        <h4>❌ 传统人工模式</h4>
+        <div class="flow-step">
+          <span class="step-icon">👤</span>
+          <div>活动配置 — 人工操作，0.8人天/次</div>
+        </div>
+        <div class="flow-step">
+          <span class="step-icon">👤</span>
+          <div>资源位配置 — 重复操作多，0.5人天/次</div>
+        </div>
+        <div class="flow-step">
+          <span class="step-icon">👤</span>
+          <div>配券操作 — 识别券类型，0.5人天/次</div>
+        </div>
+        <div class="flow-step">
+          <span class="step-icon">👤</span>
+          <div>广告素材 — 等待美术排期，3天以上交付周期</div>
+        </div>
+        <div class="flow-step">
+          <span class="step-icon">⚠️</span>
+          <div style="color:#c62828;font-weight:600;">人工出错率高，上线周期 = 天级</div>
+        </div>
+      </div>
+      <!-- Arrow -->
+      <div class="flow-arrow">➡️</div>
+      <!-- New Way -->
+      <div class="flow-col new">
+        <h4>✅ AI 自动化模式</h4>
+        <div class="flow-step">
+          <span class="step-icon">🤖</span>
+          <div>活动组件自动生成 & 配置，含回调联动</div>
+        </div>
+        <div class="flow-step">
+          <span class="step-icon">🤖</span>
+          <div>资源位自动匹配尺寸，自检查+汇总报告</div>
+        </div>
+        <div class="flow-step">
+          <span class="step-icon">🤖</span>
+          <div>优惠券自动识别各类型，自检查+汇总</div>
+        </div>
+        <div class="flow-step">
+          <span class="step-icon">🤖</span>
+          <div>AI 管线包体自动生成投放素材</div>
+        </div>
+        <div class="flow-step">
+          <span class="step-icon">🚀</span>
+          <div style="color:#2e7d32;font-weight:600;">极大降低出错率，上线周期 = 小时级</div>
+        </div>
+      </div>
+    </div>
+    <!-- Savings Row -->
+    <div class="savings-row">
+      <div class="saving-card">
+        <div class="saving-num">15+</div>
+        <div class="saving-unit">人天 / 月</div>
+        <div class="saving-label">预计节省运营配置人力</div>
+      </div>
+      <div class="saving-card">
+        <div class="saving-num">50%+</div>
+        <div class="saving-unit">人力释放</div>
+        <div class="saving-label">重复性工作自动化替代率</div>
+      </div>
+    </div>
+  </div>
+  <div class="core-conclusion">
+    <div class="label">💡 核心结论</div>
+    <p>将重复性运营配置工作自动化，实现"零代码"后台管理，人力释放 50%+，上线周期从天级缩短至小时级。</p>
+  </div>
+  <span class="page-badge">06 / 09</span>
+</div>
+
+<!-- ========== PAGE 7: 数据与SOP ========== -->
+<div class="slide" id="page7">
+  <div class="slide-header">
+    <span class="page-num">07</span>
+    <h2>内部提效 (2/2) —【数据与 SOP】智能监控，标准作业</h2>
+  </div>
+  <div class="slide-body">
+    <div class="dashboard-grid">
+      <!-- Card 1: 风控 -->
+      <div class="dash-card">
+        <div class="dash-icon">🛡️</div>
+        <h4>风控事件自动化查数脚本</h4>
+        <div class="dash-item">自动化跑数工作流，实时拦截异常交易</div>
+        <div class="dash-item">保障平台安全，减少人工巡查成本</div>
+        <div class="saving-highlight">💰 节省 0.5 人天/次</div>
+        <div class="click-hint-wrapper">
+            <img src="images/image20.png" class="dash-img img-clickable" alt="风控自动化">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+      </div>
+      <!-- Card 2: 绩效播报 -->
+      <div class="dash-card">
+        <div class="dash-icon">📊</div>
+        <h4>绩效 AI 每日分析播报</h4>
+        <div class="dash-item">营收增速 + 流量渗透双维度分析</div>
+        <div class="dash-item">周末/节假日空档期自动汇总计算、播报</div>
+        <div class="saving-highlight">💰 节省 1 小时/天 数据处理</div>
+        <div class="click-hint-wrapper" style="margin-top:8px;">
+            <img src="images/image27.png" class="dash-img img-clickable" alt="绩效播报参考">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+      </div>
+      <!-- Card 3: SOP -->
+      <div class="dash-card">
+        <div class="dash-icon">📋</div>
+        <h4>个人业务 SOP 工作流</h4>
+        <div class="dash-item">需求拆解 → 历史检索 → 方案生成</div>
+        <div class="dash-item">预算 & ROI → 标准化文档输出</div>
+        <div class="saving-highlight">💰 单任务耗时缩短65%；活动维护数从8→20个</div>
+        <div class="sop-gallery">
+          <div class="click-hint-wrapper">
+            <img src="images/image28.png" class="img-clickable" alt="SOP步骤1">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+          <div class="click-hint-wrapper">
+            <img src="images/image29.png" class="img-clickable" alt="SOP步骤2">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+          <div class="click-hint-wrapper">
+            <img src="images/image35.png" class="img-clickable" alt="SOP步骤3">
+            <div class="click-hint-overlay">
+              <span class="hint-icon">👆</span>
+              <span class="hint-text">点击预览</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="core-conclusion">
+    <div class="label">💡 核心结论</div>
+    <p>建立 AI 驱动的风控与数据哨兵，沉淀最佳实践 SOP，降低对个人经验的依赖，实现组织能力标准化。</p>
+  </div>
+  <span class="page-badge">07 / 09</span>
+</div>
+
+<!-- ========== SECTION DIVIDER ========== -->
+<div class="section-divider">
+  <div class="divider-line">PART 03 · 增长引擎</div>
+</div>
+
+<!-- ========== PAGE 8: 小游戏矩阵 ========== -->
+<div class="slide" id="page8">
+  <div class="slide-header">
+    <span class="page-num">08</span>
+    <h2>游戏化增长引擎：小游戏中心</h2>
+  </div>
+  <div class="slide-body">
+    <div class="funnel-container">
+      <!-- Left: Funnel -->
+      <div class="funnel">
+        <div class="funnel-level">📱 入口层 · 低门槛触达</div>
+        <div class="funnel-level">🎮 互动层 · 提升打开频次</div>
+        <div class="funnel-level">💰 转化层 · 反哺交易</div>
+      </div>
+      <!-- Right: Details -->
+      <div class="funnel-detail">
+        <div class="funnel-item">
+          <div class="funnel-step-num">1</div>
+          <div>
+            <h4>入口层：低门槛触达</h4>
+            <p>嵌入藏宝阁 APP / 小程序，用户无需额外下载，一键进入小游戏中心</p>
+          </div>
+        </div>
+        <div class="funnel-item">
+          <div class="funnel-step-num">2</div>
+          <div>
+            <h4>互动层：趣味玩法留存</h4>
+            <p>结合梦幻西游概念的轻量级互动，提升用户每日打开频次与停留时长</p>
+          </div>
+        </div>
+        <div class="funnel-item">
+          <div class="funnel-step-num">3</div>
+          <div>
+            <h4>转化层：引导回流交易</h4>
+            <p>游戏积分/道具兑换藏宝阁优惠券/特权，将游戏流失用户转化为藏宝阁活跃用户</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Architecture Overview -->
+    <div style="margin-top: 8px;">
+      <p style="font-size:13px;font-weight:700;color:#333;margin-bottom:10px;">📐 小游戏中心架构总览：</p>
+      <div class="click-hint-wrapper" style="display:block; width:80%; max-width:900px; margin:0 auto;">
+        <img src="images/image11.png" class="arch-header-img img-clickable" alt="小游戏架构总图">
+        <div class="click-hint-overlay">
+          <span class="hint-icon">👆</span>
+          <span class="hint-text">点击预览</span>
+        </div>
+      </div>
+    </div>
+    <!-- Game Screenshots Grid -->
+    <div style="margin-top: 16px;">
+      <p style="font-size:13px;font-weight:700;color:#333;margin-bottom:10px;">🎮 已规划小游戏矩阵：</p>
+      <div class="game-grid-5">
+        <div class="game-card">
+          <div class="click-hint-wrapper">
+              <img src="images/image12.png" alt="科举答题">
+              <div class="click-hint-overlay">
+                <span class="hint-icon">👆</span>
+                <span class="hint-text">点击预览</span>
+              </div>
+            </div>
+          <div class="game-card-body"><h4>📖 科举答题</h4></div>
+        </div>
+        <div class="game-card">
+          <div class="click-hint-wrapper">
+              <img src="images/image13.png" alt="命魂之玉模拟器">
+              <div class="click-hint-overlay">
+                <span class="hint-icon">👆</span>
+                <span class="hint-text">点击预览</span>
+              </div>
+            </div>
+          <div class="game-card-body"><h4>💎 命魂之玉</h4></div>
+        </div>
+        <div class="game-card">
+          <div class="click-hint-wrapper">
+              <img src="images/image14.png" alt="梦幻灵兽养成记">
+              <div class="click-hint-overlay">
+                <span class="hint-icon">👆</span>
+                <span class="hint-text">点击预览</span>
+              </div>
+            </div>
+          <div class="game-card-body"><h4>🐾 灵兽养成</h4></div>
+        </div>
+        <div class="game-card">
+          <div class="click-hint-wrapper">
+              <img src="images/image15.png" alt="摇钱树苗">
+              <div class="click-hint-overlay">
+                <span class="hint-icon">👆</span>
+                <span class="hint-text">点击预览</span>
+              </div>
+            </div>
+          <div class="game-card-body"><h4>🌳 摇钱树苗</h4></div>
+        </div>
+        <div class="game-card">
+          <div class="click-hint-wrapper">
+              <img src="images/image16.png" alt="每日算命">
+              <div class="click-hint-overlay">
+                <span class="hint-icon">👆</span>
+                <span class="hint-text">点击预览</span>
+              </div>
+            </div>
+          <div class="game-card-body"><h4>🔮 每日算命</h4></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="core-conclusion">
+    <div class="label">💡 核心结论</div>
+    <p>通过轻量级游戏矩阵，低成本获取并留存用户，反哺主站交易业务，构建"小游戏用户→交易用户"的增长飞轮。</p>
+  </div>
+  <span class="page-badge">08 / 09</span>
+</div>
+
+<!-- ========== SECTION DIVIDER ========== -->
+<div class="section-divider">
+  <div class="divider-line">PART 04 · 规划与挑战</div>
+</div>
+
+<!-- ========== PAGE 9: 规划与挑战 ========== -->
+<div class="slide" id="page9">
+  <div class="slide-header">
+    <span class="page-num">09</span>
+    <h2>打破瓶颈：建立 AI 驱动的敏捷开发 SOP</h2>
+  </div>
+  <div class="slide-body">
+    <div class="challenge-layout">
+      <!-- Problem Column -->
+      <div class="challenge-col problem">
+        <h3>🚨 当前痛点 (Problem)</h3>
+        <div class="challenge-item">
+          <h5>🔴 流程冗长</h5>
+          <p>传统瀑布流（策划→交互→美术→开发→测试）不适应 AI 产品的快速迭代需求</p>
+        </div>
+        <div class="challenge-item">
+          <h5>🔴 机制卡点</h5>
+          <p>创新点子多，但从 Idea 到 MVP 落地周期长，缺乏快速试错通道</p>
+        </div>
+        <div class="challenge-item">
+          <h5>🔴 协同断层</h5>
+          <p>内部 AI 能力（如数据策略）与产品端应用尚未深度打通</p>
+        </div>
+        <div class="challenge-item">
+          <h5>🔴 基建缺失</h5>
+          <p>缺乏标准技术框架、内部部署测试环境、产品/美术 review 机制</p>
+        </div>
+      </div>
+      <!-- Solution Column -->
+      <div class="challenge-col solution">
+        <h3>✅ 解决方案 (Solution)</h3>
+        <div class="challenge-item">
+          <h5>🟢 AI 敏捷管线</h5>
+          <p>申请专门的"AI 创新特区"机制，简化立项流程，技术/设计前置提供"标准件"</p>
+        </div>
+        <div class="challenge-item">
+          <h5>🟢 MVP 快速验证</h5>
+          <p>允许低完成度上线测试，按数据反馈快速迭代，运营+AI 完成组装与逻辑</p>
+        </div>
+        <div class="challenge-item">
+          <h5>🟢 研运一体化</h5>
+          <p>技术提供 Vue3 Starter Kit + Node.js 后端包，运营利用 AI 自主开发活动页面</p>
+        </div>
+        <div class="challenge-item">
+          <h5>🟢 新模式落地</h5>
+          <p>技术/设计提供基建 → 运营+策划+AI 完成组装 → 技术/设计/QA 仅做最终审核</p>
+        </div>
+      </div>
+    </div>
+    <!-- Ask Banner -->
+    <div class="ask-banner">
+      <div class="ask-icon">🎯</div>
+      <div>
+        <h4>核心诉求（Ask）</h4>
+        <p>请求管理层支持跨部门资源整合，授权建立快速落地机制：提供标准技术框架、产品/美术 review 通道、内部部署测试环境，加速 AI 产品从 Idea 到 MVP 的闭环。</p>
+      </div>
+    </div>
+  </div>
+  <div class="core-conclusion">
+    <div class="label">💡 核心结论</div>
+    <p>当前"需求周转率"被"传统开发流"卡住，亟需建立 AI 创新特区机制，实现技术基建前置、运营+AI 自主组装、快速上线验证的敏捷新范式。</p>
+  </div>
+  <span class="page-badge">09 / 09</span>
+</div>
+
+</div><!-- end slide-wrapper -->
+
+<!-- Lightbox JavaScript -->
+<script>
+(function() {
+  var overlay = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lightbox-img');
+
+  // Delegate click on all images inside slides
+  document.addEventListener('click', function(e) {
+    var img = e.target;
+    if (img.tagName === 'IMG' && img.closest('.slide') && !img.closest('.cover-bg')) {
+      e.stopPropagation();
+      lbImg.src = img.src;
+      overlay.classList.add('active');
+    }
+  });
+
+  // Close lightbox on click
+  overlay.addEventListener('click', function() {
+    overlay.classList.remove('active');
+    lbImg.src = '';
+  });
+
+  // Close on Escape key
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      overlay.classList.remove('active');
+      lbImg.src = '';
+    }
+  });
+
+  // Click-to-preview hint: dismiss each overlay individually on first click
+  document.querySelectorAll('.click-hint-wrapper').forEach(function(wrapper) {
+    wrapper.addEventListener('click', function() {
+      var hint = wrapper.querySelector('.click-hint-overlay');
+      if (hint) {
+        hint.remove();
+      }
+    }, { once: true });
+  });
+})();
+</script>
+
+</body>
+</html>
